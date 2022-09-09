@@ -13,4 +13,8 @@ In de workshop tijdens het college is er aandacht besteed aan vormgeving. Hoe ka
 
 De kleuren van de huisstijl zijn: #064663, #ECB365 en #dc932b
 
+Ik heb in mijn breakdownschets wat handige css uitgeschreven.
+![image](https://user-images.githubusercontent.com/112857487/189340874-4c339b02-5f4e-4659-bff2-8043b1cd84f3.png)
+
+
 ## W1 - Feedback
