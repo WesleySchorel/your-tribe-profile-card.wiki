@@ -5,6 +5,7 @@ Ik heb gewerkt aan mijn visitekaartje gewerkt. Om het menu van mijn pagina werke
 
 ## W1 - CSS Basics
 Ik heb de padding aangepast zodat de tekst op de juiste plaatst binnen de card staat. Doormiddel van de padding wordt er een ruimte gecreëerd rondom de inhoud van het element.
+
 ![image](https://user-images.githubusercontent.com/112857487/189337354-e614623a-9e27-4cbc-8382-b11354bbd018.png)
 
 
