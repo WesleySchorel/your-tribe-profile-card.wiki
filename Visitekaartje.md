@@ -1,11 +1,16 @@
 ## W1 - HTML Basics
-Ik heb gewerkt aan mijn visitekaartje gewerkt. 
+Ik heb gewerkt aan mijn visitekaartje gewerkt. Om het menu van mijn pagina werkend te krijgen heb ik a href="" toegevoegd die doorverwijzen naar de volgende html pagina.
 ![image](https://user-images.githubusercontent.com/112857487/189336027-8c0e2d18-79a6-417f-be9c-a49811a02cdb.png)
 
 
 ## W1 - CSS Basics
-Ik heb 
+Ik heb de padding aangepast zodat de tekst op de juiste plaatst binnen de card staat.
+![image](https://user-images.githubusercontent.com/112857487/189337354-e614623a-9e27-4cbc-8382-b11354bbd018.png)
+
 
 ## W1 - Visual hierarchy
+In de workshop tijdens het college is er aandacht besteed aan vormgeving. Hoe kan je kleuren, vormen en groottes gebruiken om het doel van de website te verduidelijken. Ik heb geëxperimenteerd met de grote van de titel, ik heb verschillende kleuren paletten uitgeprobeerd. Ik denk dat het er goed uitziet.
+
+De kleuren van de huisstijl zijn: #064663, #ECB365 en #dc932b
 
 ## W1 - Feedback
