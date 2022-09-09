@@ -8,7 +8,7 @@ Ik heb de padding aangepast zodat de tekst op de juiste plaatst binnen de card s
 
 ![image](https://user-images.githubusercontent.com/112857487/189337354-e614623a-9e27-4cbc-8382-b11354bbd018.png)
 
-Ik heb een hover op de op de <a href=""> gemaakt doormiddel van een .btn class en een .btn:hover class toe te voegen.
+Ik heb een hover op de op de a href="" gemaakt doormiddel van een .btn class en een .btn:hover class toe te voegen.
 
 ![image](https://user-images.githubusercontent.com/112857487/189342429-5b9588b0-3429-468b-99d2-c99173eb8a5e.png)
 
