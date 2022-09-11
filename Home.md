@@ -1,1 +1,1 @@
-Welkom op de wiki van mijn visitekaartje.
+Welkom op de wiki van mijn visitekaartje. Hier kunt u alle progressie vinden van het visitekaartje. 
