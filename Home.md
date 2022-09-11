@@ -1,1 +1,1 @@
-Welcome to the your-tribe-profile-card wiki!
+Welkom op de wiki van mijn visitekaartje.
