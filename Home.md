@@ -1,1 +1,1 @@
-Welkom op de wiki van mijn visitekaartje. Hier kunt u alle progressie vinden van het visitekaartje. 
+Welkom op de wiki van mijn visitekaartje. Hier kunt u alle progressie vinden van het visitekaartje. https://github.com/WesleySchorel/your-tribe-profile-card/wiki/W1
